@@ -1,3 +1,8 @@
 Nazwa usługi: Szybka diagnostyka przy łóżku pacjenta (POCT)
 Opis: Usługa polega na wykonywaniu wybranych badań laboratoryjnych (np. gazometria, troponina, glukoza, parametry krzepnięcia) bezpośrednio przy pacjencie na oddziale, za pomocą przenośnych analizatorów. Wynik jest dostępny w kilka minut i trafia automatycznie do dokumentacji pacjenta.
 Cele: Skrócenie czasu oczekiwania na wynik oraz przyspieszenie decyzji klinicznych.
+
+Korzyści dla pacjentów:
+- Szybszy wynik badania i krótszy czas oczekiwania na decyzję lekarza.
+- Mniejsza liczba pobrań krwi dzięki badaniom z niewielkiej próbki.
+- Szybsze rozpoczęcie leczenia w stanach nagłych.
