@@ -1,0 +1,4 @@
+Potencjalne ryzyka:
+1. Mniejsza dokładność wyników niż w laboratorium centralnym, jeśli analizatory nie przejdą walidacji.
+2. Brak odpowiedniej kontroli jakości i kalibracji urządzeń na oddziałach.
+3. Błędy w wykonaniu badania przez personel bez przeszkolenia oraz brak integracji wyników z dokumentacją pacjenta.
