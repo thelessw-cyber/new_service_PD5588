@@ -1,0 +1,4 @@
+Ankieta dla pacjentów:
+1. Czy kiedykolwiek czekałeś dłużej niż godzinę na wynik badania? (tak/nie)
+2. Jakie są Twoje główne obawy związane z badaniami wykonywanymi przy łóżku pacjenta?
+3. Czy wolisz szybki wynik przy łóżku zamiast badania w laboratorium? (tak/nie)
