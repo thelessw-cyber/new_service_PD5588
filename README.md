@@ -57,6 +57,6 @@ git switch --detach v1.0                   # podgląd wersji oznaczonej tagiem v
 - W trakcie pracy zmieniłam pomysł na inny, więc usunęłam lokalne repozytorium (które nie było jeszcze wysłane na GitHub) i utworzyłam je od nowa.
 
 ## Tryb scalenia gałęzi marketing
-GIT scalił gałąź `marketing` z `main` w trybie **fast-forward**. Po utworzeniu gałęzi `marketing` na gałęzi `main` nie pojawiły się żadne nowe commity, więc historia się nie rozeszła, a `marketing` był po prostu o kilka commitów dalej niż `main`. GIT nie musiał łączyć dwóch rozbieżnych historii, tylko przesunął wskaźnik `main` na ostatni commit gałęzi `marketing`. Nie powstał osobny commit scalający.
+GIT scalił gałąź `marketing` z `main` w trybie **fast-forward**. Po utworzeniu gałęzi `marketing` na gałęzi `main` nie pojawiły się żadne nowe commity, więc historia nie rozdzieliła się na dwie odnogi, a `marketing` był po prostu o kilka commitów dalej niż `main`. GIT nie musiał łączyć dwóch rozbieżnych historii, tylko przesunął wskaźnik `main` na ostatni commit gałęzi `marketing`. Nie powstał osobny commit scalający.
 
-W zadaniu GIT_7 było inaczej: obie gałęzie (`main` i `test`) miały własne, różne commity zmieniające to samo miejsce w `README.md`. Historie się rozeszły, więc fast-forward nie był możliwy. GIT zastosował scalanie z nowym commitem scalającym (strategia `ort`), wykrył konflikt i trzeba było rozwiązać go ręcznie.
+W zadaniu GIT_7 było inaczej: obie gałęzie (`main` i `test`) miały własne, różne commity zmieniające to samo miejsce w `README.md`. Historia rozdzieliła się na dwie odnogi, więc fast-forward nie był możliwy. GIT zastosował scalanie z nowym commitem scalającym (strategia `ort`), wykrył konflikt i trzeba było rozwiązać go ręcznie.
